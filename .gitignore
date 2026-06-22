@@ -1,0 +1,6 @@
+.DS_Store
+*.ex5
+*.ex4
+*.log
+MQL5/Logs/
+MQL5/Files/
